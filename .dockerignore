@@ -1,0 +1,3 @@
+node_module
+#it ignore all the file who have extension txt
+*.txt  
